@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Compass</title>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Goggle Font CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- Animate CSS CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body class="font-[inter] bg-linear-to-br from-[#D8EBF1] via-[#F9F4EA] to-[#F9EAE2] bg-no-repeat min-h-[100dvh] animate__animated animate__fadeIn">
+    <header class="p-5.5 text-center">
+        <!-- Header Image -->
+        <div class="mb-5.5 relative flex justify-center">
+            <!-- Image -->
+            <img src="/assets/Simple round compass.png" id="compassImage" alt="compass-simple" class="w-35 h-35">
+
+            <!-- Icon -->
+            <div class="text-slate-100 bg-[#F09475] h-8 w-8 rounded-full flex items-center justify-center absolute bottom-5 translate-x-10 animate-bounce">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+        </div>
+
+        <h1 class="text-5xl text-[#262F40] font-serif font-medium mb-3.5">Travel Compass</h1>
+        <p class="text-lg text-slate-500">Find where you are & explore your favorite destinations</p>
+    </header>    
+
+    <main>
+        <section class="w-[90%] p-5.5 mx-auto space-y-7.5 max-w-3xl">
+            <!-- Current Location Start --> 
+            <div>
+                <!-- Button -->
+                <div class="mb-15">
+                    <button id="getLocationBtn" type="button" class="flex justify-center items-center text-center text-xl gap-1.5 px-10 py-4.5 bg-linear-to-r from-[#2FB6AF] via-[#32B3B6] to-[#38AFC2] text-slate-100 font-semibold w-fit rounded-xl cursor-pointer hover:-translate-y-1.5 hover:shadow-lg transition-all duration-300 mx-auto">
+                        <i class="fa-regular fa-compass"></i>
+                        Get My Location
+                    </button>
+                </div>
+
+                <!-- Location Card Container-->
+                <div id="locationContainer" class="p-5.5 bg-[#FDFDFC] rounded-xl shadow-sm">
+                   <!-- Location -->
+                </div>
+            </div>
+            <!-- Current Location End --> 
+
+            <!-- Favorite Place Start -->
+            <div>
+                <!-- Title -->
+                <div class="flex gap-3.5 items-center mb-3.5">
+                    <!-- Icon -->
+                    <div class="w-10 h-10 flex items-center justify-center text-xl bg-[#F09475]/35 text-[#F09475] rounded-full">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h1 class="font-serif font-medium text-2xl">Favorite Place</h1>
+                </div>
+
+                <!-- Input Favorite Place -->
+                <div class="flex items-center gap-3.5 mb-5">
+                    <input type="text" id="fPlace" required placeholder="Add Favorite Place ... " class="w-full border border-slate-500/50 bg-[#F1F6F9] px-5.5 py-3.5 rounded-2xl outline-none focus:ring-2 focus:ring-[#32B3B6] transition-all duration-200">
+                    <button id="addFavoritePlaceBtn" type="button" class="px-3.5 py-3.5 text-slate-100 bg-linear-to-br from-[#EE9771] to-[#EAA465] flex gap-3.5 items-center justify-center text-center rounded-2xl font-medium cursor-pointer hover:-translate-y-1.5 hover:shadow-md transition-all duration-200">
+                        <i class="fa-solid fa-plus"></i>
+                        Add
+                    </button>
+                </div>
+
+                <!-- Favorite Place Container -->
+                <div id="favoritePlaceContainer" class="p-5.5 bg-[#FDFDFC] rounded-xl shadow-sm grid gap-5.5">
+                </div>
+            </div>
+            <!-- Favorite Place End -->
+        </section>
+    </main>
+
+    <footer class="my-10">
+        <p class="text-slate-500 text-center">💡 Tip: Click "See Route" to open Google Maps navigation</p>
+    </footer>
+    <!-- Sweet Alert CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
